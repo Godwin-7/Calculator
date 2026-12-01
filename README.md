@@ -1,2 +1,2 @@
 # CN PROJECT
-Calculator
+CALCULATOR 
